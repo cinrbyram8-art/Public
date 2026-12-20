@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "tiktokspawner",
+  "version": "${version}",
+  "name": "TikTok Mob Spawner (26.3)",
+  "description": "Sunucusuz, tek oyunculu TikTok Live mob dogurma ve ekran ici odul tablosu modu (127.0.0.1:8765).",
+  "authors": ["YayinKurulum"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.yayin.tiktokspawner.TikTokSpawnerMod"
+    ],
+    "client": [
+      "com.yayin.tiktokspawner.TikTokHudClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
